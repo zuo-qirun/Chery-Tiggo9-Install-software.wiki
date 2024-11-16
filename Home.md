@@ -7,7 +7,7 @@
 
 欢迎各位对本wiki进行贡献！
 
-###联系方式：
+### 联系方式：
 
 * 在本仓库提交[issues](https://github.com/zuo-qirun/Chery-Tiggo9-Install-software/issues)
 * 邮箱: zuoqirun2009@126.com
